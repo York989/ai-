@@ -1,0 +1,1 @@
+"{\"session_id\":\"e50e69eb\",\"states\":[{\"name\":\"Speaker\",\"state\":{\"mute\":false,\"volume\":60}},{\"name\":\"Screen\",\"state\":{\"brightness\":2}},{\"name\":\"Light\",\"state\":{\"power\":false,\"red\":0,\"green\":0,\"blue\":0}}],\"type\":\"iot\",\"update\":true}"
